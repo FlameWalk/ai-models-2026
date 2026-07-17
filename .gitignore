@@ -1,2 +1,7 @@
 deploy.tar.gz
 deploy.zip
+_git_installer.exe
+*.exe
+ORIGINAL_backup.html
+Thumbs.db
+.DS_Store
