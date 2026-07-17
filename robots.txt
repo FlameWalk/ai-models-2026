@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://flamewalk.github.io/ai-models-2026/sitemap.xml

@@ -1,0 +1,21 @@
+{
+  "name": "Panel Global de Modelos de IA 2026",
+  "short_name": "Modelos IA 2026",
+  "description": "Comparativa exhaustiva de 50+ modelos de IA con benchmarks interactivos, historia de la IA y artículos generados por IA. Por Daniel Rosario.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06070b",
+  "theme_color": "#06070b",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "reference", "productivity"],
+  "author": "Daniel Rosario"
+}
